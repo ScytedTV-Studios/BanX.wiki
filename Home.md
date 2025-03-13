@@ -1,1 +1,1 @@
-Welcome to the BanX wiki!
+Welcome to the **Ban X** wiki!
